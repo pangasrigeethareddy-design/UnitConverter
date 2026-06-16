@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit Converter Pro</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Unit Converter Pro</h1>
+<button id="themeToggle">🌙 Toggle Theme</button>
+<div class="card">
+<input id="value" type="number" placeholder="Enter value">
+<select id="fromUnit"><option value="m">Meter</option><option value="km">Kilometer</option><option value="cm">Centimeter</option></select>
+<button id="swapBtn">⇄</button>
+<select id="toUnit"><option value="km">Kilometer</option><option value="m">Meter</option><option value="cm">Centimeter</option></select>
+<h2 id="result">Result: 0</h2>
+<button id="copyBtn">Copy</button>
+<button id="clearBtn">Clear</button>
+</div>
+<div class="card">
+<h3>History</h3>
+<ul id="history"></ul>
+<button id="exportBtn">Export CSV</button>
+</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
